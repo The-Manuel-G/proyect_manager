@@ -1,0 +1,17 @@
+/* ...existing styles... */
+
+/* Estilos para impresión */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  /* Mejores colores para impresión */
+  .print\:text-black {
+    color: black !important;
+  }
+  
+  .print\:border-gray {
+    border-color: #6b7280 !important;
+  }
+}

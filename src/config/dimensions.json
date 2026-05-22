@@ -1,0 +1,16 @@
+{
+  "dimensions": {
+    "continuidad": {
+      "name": "Continuidad Operativa",
+      "weight": 70,
+      "description": "Evalúa la capacidad del proyecto para mantener operaciones críticas"
+    },
+    "gestion": {
+      "name": "Gestión de Riesgo", 
+      "weight": 30,
+      "description": "Evalúa la capacidad del proyecto para gestionar y mitigar riesgos"
+    }
+  },
+  "lastUpdated": "2025-07-03T12:00:00.000Z",
+  "version": "1.0.2"
+}

@@ -1,0 +1,13 @@
+{
+  "appId": "09d9cd52-711f-4ca5-a0aa-05705fff0659",
+  "appDisplayName": "Evaluador de  proyectos",
+  "description": null,
+  "environmentId": "4a12a550-b09d-e3b2-a74b-252384e10b06",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "region": "prod",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}

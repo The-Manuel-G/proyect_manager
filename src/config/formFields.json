@@ -1,0 +1,51 @@
+{
+  "formFields": {
+    "origenCapital": {
+      "label": "Origen de los Fondos",
+      "type": "select",
+      "required": false,
+      "options": [
+        { "value": "Opr Red", "label": "Opr Red" },
+        { "value": "TI", "label": "TI" },
+  { "value": "SICORP", "label": "SICORP" }
+     
+      
+      ]
+    },
+    "tipo": {
+      "label": "Tipo",
+      "type": "select",
+      "required": false,
+      "options": [
+        { "value": "Capex", "label": "Capex" },
+        { "value": "Opex", "label": "Opex" }
+      ]
+    },
+    "moneda": {
+      "label": "Moneda",
+      "type": "select",
+      "required": false,
+      "options": [
+        { "value": "USD", "label": "USD - Dólar Americano" },
+        { "value": "EUR", "label": "EUR - Euro" },
+        { "value": "MXN", "label": "MXN - Peso Mexicano" },
+        { "value": "DOP", "label": "DOP - Peso Dominicano" },
+        { "value": "CRC", "label": "CRC - Colón Costarricense" }
+      ]
+    },
+    "clasificacion": {
+      "label": "Clasificación/Categoría",
+      "type": "select",
+      "required": false,
+      "options": [
+        { "value": "Infraestructura", "label": "Infraestructura" },
+        { "value": "Desarrollo", "label": "Desarrollo" },
+        { "value": "Seguridad", "label": "Seguridad" },
+        { "value": "Operaciones", "label": "Operaciones" },
+        { "value": "Innovación", "label": "Innovación" }
+      ]
+    }
+  },
+  "lastUpdated": "2025-07-03T12:00:00.000Z",
+  "version": "1.0.0"
+}
