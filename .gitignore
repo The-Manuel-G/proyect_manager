@@ -153,3 +153,20 @@ Desktop.ini
 # Temporary files
 *.tmp
 *.temp 
+
+
+release/
+*.exe
+*.asar
+
+# Build outputs
+release/
+dist/
+out/
+
+# Electron build artifacts
+*.exe
+*.asar
+*.dll
+*.pak
+*.bin
